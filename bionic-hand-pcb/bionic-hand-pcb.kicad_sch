@@ -1,0 +1,64 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "92a54676-0822-4303-b576-3f49b29e7614")
+	(paper "A4")
+	(lib_symbols)
+	(bus
+		(pts
+			(xy 195.58 90.17) (xy 195.58 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55e13708-8b8c-4b24-87aa-2e43307c8680")
+	)
+	(bus
+		(pts
+			(xy 243.84 101.6) (xy 243.84 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f45c87-0165-4301-9af5-7ea239536dc9")
+	)
+	(bus
+		(pts
+			(xy 163.83 90.17) (xy 195.58 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acddb203-d836-477b-a8b3-6d36c5bae119")
+	)
+	(bus
+		(pts
+			(xy 195.58 101.6) (xy 243.84 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f326c4-5fb5-4c51-be0b-01c179ecf304")
+	)
+	(bus
+		(pts
+			(xy 163.83 66.04) (xy 163.83 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f88a9329-12f2-4be4-bd12-6ff283c5f32c")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
