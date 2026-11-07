@@ -1,0 +1,18 @@
+{
+  "review_date": "2026-11-06",
+  "converter": "easyeda2kicad==1.0.1",
+  "kicad": "9.0.7",
+  "parts": {
+    "C841386": {
+      "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps56637.pdf",
+      "pdf_sha256": "18edaff6769b0d5c3d0cdef66df1232538cd357bbaac214df138969f9b0d6745"
+    },
+    "C22445513": {
+      "datasheet_url": "https://www.ti.com/lit/ds/symlink/tps56837h.pdf",
+      "pdf_sha256": "aec8f932eb5eec8cea334e854349b8bc067fd2197a0b398f954d5a42af67802f"
+    }
+  },
+  "package_drawing": "RPA0010A / 4224047/A / 01/2018",
+  "status": "pinout and land pattern reviewed",
+  "scope": "libraries only"
+}
